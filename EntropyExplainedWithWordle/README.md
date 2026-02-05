@@ -11,7 +11,6 @@ It uses **Shannon entropy** to always select the word that provides the highest 
 The solver displays the word with the **highest average information gain** (measured in bits).  
 
 - In the **master** branch, the project uses **multithreading** to speed up the calculations (defaults to 16 threads).  
-- In the **nonMulti** branch, it runs on a single thread.
 
 ## Credits
 
